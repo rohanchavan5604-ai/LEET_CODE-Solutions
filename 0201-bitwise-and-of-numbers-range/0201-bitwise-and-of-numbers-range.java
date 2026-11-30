@@ -1,0 +1,18 @@
+class Solution {
+    public int rangeBitwiseAnd(int left, int right) {
+
+        int count = 0;
+
+        while (left != right) {
+            left = left >> 1;
+            right = right >> 1;
+            count++;
+        }
+
+        return left << count;
+    }
+}
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
